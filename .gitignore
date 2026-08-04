@@ -1,27 +1,26 @@
-# Datos - nunca se suben al repo, pesan demasiado
-datos/originales/*
-datos/procesados/*
-datos/externos/*
-!datos/originales/.gitkeep
-!datos/procesados/.gitkeep
-!datos/externos/.gitkeep
-# Modelos entrenados - se comparten aparte, no por Git
-modelos_entrenados/*.pkl
-modelos_entrenados/*.joblib
-!modelos_entrenados/.gitkeep
+# Datos
+# (sin reglas, Git permitirá subir archivos)
+
+# Modelos entrenados
+# (sin reglas, Git permitirá subir archivos)
+
 # Entornos virtuales
 venv/
 .venv/
 env/
+
 # Python
 __pycache__/
 *.pyc
 *.pyo
+
 # Jupyter
 .ipynb_checkpoints/
+
 # Archivos del sistema operativo
 .DS_Store
 Thumbs.db
+
 # Configuración de editores
 .vscode/
 .idea/
