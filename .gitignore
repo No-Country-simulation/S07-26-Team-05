@@ -1,5 +1,6 @@
 # Datos
-# (sin reglas, Git permitirá subir archivos)
+datos/originales/*
+!datos/originales/.gitkeep
 
 # Modelos entrenados
 # (sin reglas, Git permitirá subir archivos)
